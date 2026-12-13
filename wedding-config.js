@@ -31,7 +31,7 @@ window.weddingConfig = {
   },
   eventsResidenceHi: "हमारे निवास स्थान पर",
   eventsResidenceEn: "At Our Residence",
-  eventsResidenceMapLink: "https://maps.app.goo.gl/ogiamMcubiq4akz46", // Google Maps link for Haldi, Mehendi and Baraat departure
+  eventsResidenceMapLink: "https://maps.app.goo.gl/6BCxSV1mNYUtharq7", // Google Maps link for Haldi, Mehendi and Baraat departure
   events: {
     haldi: {
       headingHi: "हल्दी", headingEn: "Haldi",
@@ -44,7 +44,7 @@ window.weddingConfig = {
       time: "6:00 PM", dateHi: "२३ फ़रवरी २०२७", dateEn: "23rd February 2027", timeHi: "साँय ६:०० बजे", timeEn: "6:00 PM"
     },
     wedding: {
-      headingHi: "बारात प्रस्थान", headingEn: "Departure of Baraat",
+      headingHi: "बारात प्रस्थान", headingEn: " Baraat Procession",
       date: "24th February 2027",
       time: "7:00 PM", dateHi: "२४ फ़रवरी २०२७", dateEn: "24th February 2027", timeHi: "साँय ७:०० बजे", timeEn: "7:00 PM"
     }
