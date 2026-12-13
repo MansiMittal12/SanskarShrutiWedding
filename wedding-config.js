@@ -44,7 +44,7 @@ window.weddingConfig = {
       time: "6:00 PM", dateHi: "२३ फ़रवरी २०२७", dateEn: "23rd February 2027", timeHi: "साँय ६:०० बजे", timeEn: "6:00 PM"
     },
     wedding: {
-      headingHi: "बारात प्रस्थान", headingEn: "Baraat Prasthan",
+      headingHi: "बारात प्रस्थान", headingEn: "Departure of Baraat",
       date: "24th February 2027",
       time: "7:00 PM", dateHi: "२४ फ़रवरी २०२७", dateEn: "24th February 2027", timeHi: "साँय ७:०० बजे", timeEn: "7:00 PM"
     }
